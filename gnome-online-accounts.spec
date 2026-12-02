@@ -11,11 +11,11 @@
 
 Name:		gnome-online-accounts
 Version:	3.58.1
-Release:	5
+Release:	6
 Summary:	Provide online accounts information
 Group:		Graphical desktop/GNOME
 License:	LGPLv2+
-URL:		https://developer.gnome.org/goa/stable/
+URL:		https://wiki.gnome.org/Projects/GnomeOnlineAccounts
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires: pkgconfig(cheese-gtk)
 BuildRequires: pkgconfig(dbus-glib-1)
